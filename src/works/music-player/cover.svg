@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F6F4EF"/>
+  <path d="M120 140 Q800 300 1480 140" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <!-- vinyl behind the cover -->
+  <circle cx="895" cy="470" r="200" fill="#111111"/><circle cx="895" cy="470" r="180" fill="none" stroke="#3a3a3a" stroke-width="2"/><circle cx="895" cy="470" r="160" fill="none" stroke="#3a3a3a" stroke-width="2"/><circle cx="895" cy="470" r="140" fill="none" stroke="#3a3a3a" stroke-width="2"/><circle cx="895" cy="470" r="120" fill="none" stroke="#3a3a3a" stroke-width="2"/><circle cx="895" cy="470" r="100" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+  <circle cx="895" cy="470" r="58" fill="#2BB5B8" stroke="#111111" stroke-width="3"/>
+  <circle cx="895" cy="470" r="8" fill="#F6F4EF"/>
+  <g transform="rotate(4 260 169.55017301038063)">
+    <line x1="260" y1="169.55017301038063" x2="210" y2="213.55017301038063" stroke="#111111" stroke-width="3"/>
+    <line x1="260" y1="169.55017301038063" x2="310" y2="213.55017301038063" stroke="#111111" stroke-width="3"/>
+    <rect x="180" y="220.55017301038063" width="170" height="206" rx="16" fill="#111111"/>
+    <rect x="175" y="213.55017301038063" width="170" height="206" rx="16" fill="#fff" stroke="#111111" stroke-width="4"/>
+    <rect x="191" y="229.55017301038063" width="138" height="120" rx="10" fill="#2BB5B8" stroke="#111111" stroke-width="3"/>
+    <circle cx="260" cy="279.5501730103806" r="28" fill="#fff" stroke="#111111" stroke-width="3"/>
+    <rect x="234" y="323.5501730103806" width="52" height="10" rx="5" fill="#111111"/>
+    <text x="191" y="379.5501730103806" font-family="'Bricolage Grotesque','Arial Black','Segoe UI Black',Arial,sans-serif" font-weight="800" font-size="22" fill="#111111">Night drive</text>
+    <rect x="191" y="393.5501730103806" width="80" height="9" rx="4.5" fill="#CFCBC1"/>
+    <circle cx="260" cy="169.55017301038063" r="9" fill="#F5A65B" stroke="#111111" stroke-width="3"/>
+  </g>
+  <g transform="rotate(-3 460 200)">
+    <line x1="460" y1="200" x2="410" y2="244" stroke="#111111" stroke-width="3"/>
+    <line x1="460" y1="200" x2="510" y2="244" stroke="#111111" stroke-width="3"/>
+    <rect x="380" y="251" width="170" height="206" rx="16" fill="#111111"/>
+    <rect x="375" y="244" width="170" height="206" rx="16" fill="#fff" stroke="#111111" stroke-width="4"/>
+    <rect x="391" y="260" width="138" height="120" rx="10" fill="#FF8FA3" stroke="#111111" stroke-width="3"/>
+    <circle cx="460" cy="310" r="28" fill="#fff" stroke="#111111" stroke-width="3"/>
+    <rect x="434" y="354" width="52" height="10" rx="5" fill="#111111"/>
+    <text x="391" y="410" font-family="'Bricolage Grotesque','Arial Black','Segoe UI Black',Arial,sans-serif" font-weight="800" font-size="22" fill="#111111">Favorites</text>
+    <rect x="391" y="424" width="80" height="9" rx="4.5" fill="#CFCBC1"/>
+    <circle cx="460" cy="200" r="9" fill="#F5A65B" stroke="#111111" stroke-width="3"/>
+  </g>
+  <g transform="rotate(3 1140 200)">
+    <line x1="1140" y1="200" x2="1090" y2="244" stroke="#111111" stroke-width="3"/>
+    <line x1="1140" y1="200" x2="1190" y2="244" stroke="#111111" stroke-width="3"/>
+    <rect x="1060" y="251" width="170" height="206" rx="16" fill="#111111"/>
+    <rect x="1055" y="244" width="170" height="206" rx="16" fill="#fff" stroke="#111111" stroke-width="4"/>
+    <rect x="1071" y="260" width="138" height="120" rx="10" fill="#B9E769" stroke="#111111" stroke-width="3"/>
+    <circle cx="1140" cy="310" r="28" fill="#fff" stroke="#111111" stroke-width="3"/>
+    <rect x="1114" y="354" width="52" height="10" rx="5" fill="#111111"/>
+    <text x="1071" y="410" font-family="'Bricolage Grotesque','Arial Black','Segoe UI Black',Arial,sans-serif" font-weight="800" font-size="22" fill="#111111">Telegram</text>
+    <rect x="1071" y="424" width="80" height="9" rx="4.5" fill="#CFCBC1"/>
+    <circle cx="1140" cy="200" r="9" fill="#F5A65B" stroke="#111111" stroke-width="3"/>
+  </g>
+  <g transform="rotate(-4 1340 169.5501730103806)">
+    <line x1="1340" y1="169.5501730103806" x2="1290" y2="213.5501730103806" stroke="#111111" stroke-width="3"/>
+    <line x1="1340" y1="169.5501730103806" x2="1390" y2="213.5501730103806" stroke="#111111" stroke-width="3"/>
+    <rect x="1260" y="220.5501730103806" width="170" height="206" rx="16" fill="#111111"/>
+    <rect x="1255" y="213.5501730103806" width="170" height="206" rx="16" fill="#fff" stroke="#111111" stroke-width="4"/>
+    <rect x="1271" y="229.5501730103806" width="138" height="120" rx="10" fill="#F2C14E" stroke="#111111" stroke-width="3"/>
+    <circle cx="1340" cy="279.5501730103806" r="28" fill="#fff" stroke="#111111" stroke-width="3"/>
+    <rect x="1314" y="323.5501730103806" width="52" height="10" rx="5" fill="#111111"/>
+    <text x="1271" y="379.5501730103806" font-family="'Bricolage Grotesque','Arial Black','Segoe UI Black',Arial,sans-serif" font-weight="800" font-size="22" fill="#111111">Most played</text>
+    <rect x="1271" y="393.5501730103806" width="80" height="9" rx="4.5" fill="#CFCBC1"/>
+    <circle cx="1340" cy="169.5501730103806" r="9" fill="#F5A65B" stroke="#111111" stroke-width="3"/>
+  </g>
+  <!-- hanging cover -->
+  <g transform="rotate(-3 800 220)">
+    <line x1="800" y1="220" x2="690" y2="330" stroke="#111111" stroke-width="4"/>
+    <line x1="800" y1="220" x2="910" y2="330" stroke="#111111" stroke-width="4"/>
+    <rect x="650" y="340" width="320" height="320" rx="22" fill="#111111"/>
+    <rect x="640" y="330" width="320" height="320" rx="22" fill="#fff" stroke="#111111" stroke-width="5"/>
+    <rect x="662" y="352" width="276" height="276" rx="14" fill="#F5A65B" stroke="#111111" stroke-width="4"/>
+    <circle cx="800" cy="468" r="70" fill="#FFF6E8" stroke="#111111" stroke-width="4"/>
+    <circle cx="800" cy="468" r="14" fill="#111111"/>
+    <rect x="740" y="566" width="120" height="20" rx="10" fill="#111111"/>
+    <circle cx="800" cy="220" r="12" fill="#2BB5B8" stroke="#111111" stroke-width="4"/>
+  </g>
+  <text x="800" y="712" text-anchor="middle" font-family="'Bricolage Grotesque','Arial Black','Segoe UI Black',Arial,sans-serif" font-weight="800" font-size="50" letter-spacing="-1.5" fill="#111111">Your music, your way</text>
+  <text x="800" y="744" text-anchor="middle" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="22" fill="#55524C">Offline · no ads · no accounts</text>
+  <rect x="540" y="800" width="6" height="12" rx="3" fill="#111111"/>
+  <rect x="550" y="785.5" width="6" height="41" rx="3" fill="#111111"/>
+  <rect x="560" y="790.5" width="6" height="31" rx="3" fill="#111111"/>
+  <rect x="570" y="793" width="6" height="26" rx="3" fill="#111111"/>
+  <rect x="580" y="785.5" width="6" height="41" rx="3" fill="#111111"/>
+  <rect x="590" y="789.5" width="6" height="33" rx="3" fill="#111111"/>
+  <rect x="600" y="793.5" width="6" height="25" rx="3" fill="#111111"/>
+  <rect x="610" y="786.5" width="6" height="39" rx="3" fill="#111111"/>
+  <rect x="620" y="791" width="6" height="30" rx="3" fill="#111111"/>
+  <rect x="630" y="789" width="6" height="34" rx="3" fill="#111111"/>
+  <rect x="640" y="784.5" width="6" height="43" rx="3" fill="#111111"/>
+  <rect x="650" y="794" width="6" height="24" rx="3" fill="#111111"/>
+  <rect x="660" y="788.5" width="6" height="35" rx="3" fill="#111111"/>
+  <rect x="670" y="791" width="6" height="30" rx="3" fill="#111111"/>
+  <rect x="680" y="792.5" width="6" height="27" rx="3" fill="#111111"/>
+  <rect x="690" y="785" width="6" height="42" rx="3" fill="#111111"/>
+  <rect x="700" y="786.5" width="6" height="39" rx="3" fill="#111111"/>
+  <rect x="710" y="797.5" width="6" height="17" rx="3" fill="#111111"/>
+  <rect x="720" y="788.5" width="6" height="35" rx="3" fill="#111111"/>
+  <rect x="730" y="792.5" width="6" height="27" rx="3" fill="#111111"/>
+  <rect x="740" y="788" width="6" height="36" rx="3" fill="#111111"/>
+  <rect x="750" y="783" width="6" height="46" rx="3" fill="#111111"/>
+  <rect x="760" y="793" width="6" height="26" rx="3" fill="#111111"/>
+  <rect x="770" y="792" width="6" height="28" rx="3" fill="#111111"/>
+  <rect x="780" y="789.5" width="6" height="33" rx="3" fill="#111111"/>
+  <rect x="790" y="792" width="6" height="28" rx="3" fill="#111111"/>
+  <rect x="800" y="785.5" width="6" height="41" rx="3" fill="#111111"/>
+  <rect x="810" y="784.5" width="6" height="43" rx="3" fill="#111111"/>
+  <rect x="820" y="795.5" width="6" height="21" rx="3" fill="#111111"/>
+  <rect x="830" y="789.5" width="6" height="33" rx="3" fill="#111111"/>
+  <rect x="840" y="794" width="6" height="24" rx="3" fill="#111111"/>
+  <rect x="850" y="791" width="6" height="30" rx="3" fill="#CFCBC1"/>
+  <rect x="860" y="782" width="6" height="48" rx="3" fill="#CFCBC1"/>
+  <rect x="870" y="789.5" width="6" height="33" rx="3" fill="#CFCBC1"/>
+  <rect x="880" y="796.5" width="6" height="19" rx="3" fill="#CFCBC1"/>
+  <rect x="890" y="793.5" width="6" height="25" rx="3" fill="#CFCBC1"/>
+  <rect x="900" y="794.5" width="6" height="23" rx="3" fill="#CFCBC1"/>
+  <rect x="910" y="787.5" width="6" height="37" rx="3" fill="#CFCBC1"/>
+  <rect x="920" y="781.5" width="6" height="49" rx="3" fill="#CFCBC1"/>
+  <rect x="930" y="793.5" width="6" height="25" rx="3" fill="#CFCBC1"/>
+  <rect x="940" y="792.5" width="6" height="27" rx="3" fill="#CFCBC1"/>
+  <rect x="950" y="793.5" width="6" height="25" rx="3" fill="#CFCBC1"/>
+  <rect x="960" y="793.5" width="6" height="25" rx="3" fill="#CFCBC1"/>
+  <rect x="970" y="784" width="6" height="44" rx="3" fill="#CFCBC1"/>
+  <rect x="980" y="786" width="6" height="40" rx="3" fill="#CFCBC1"/>
+  <rect x="990" y="797.5" width="6" height="17" rx="3" fill="#CFCBC1"/>
+  <rect x="1000" y="795" width="6" height="22" rx="3" fill="#CFCBC1"/>
+  <rect x="1010" y="797" width="6" height="18" rx="3" fill="#CFCBC1"/>
+  <rect x="1020" y="786.5" width="6" height="39" rx="3" fill="#CFCBC1"/>
+  <rect x="1030" y="784" width="6" height="44" rx="3" fill="#CFCBC1"/>
+  <rect x="1040" y="791.5" width="6" height="29" rx="3" fill="#CFCBC1"/>
+  <rect x="1050" y="796.5" width="6" height="19" rx="3" fill="#CFCBC1"/>
+  <circle cx="850" cy="806" r="11" fill="#F5A65B" stroke="#111111" stroke-width="3"/>
+  <!-- controls -->
+  <g fill="#111111">
+    <path d="M668 882 v40 l-30 -20z M640 882 v40 h-6 v-40z"/>
+    <path d="M932 882 v40 l30 -20z M960 882 v40 h6 v-40z"/>
+  </g>
+  <circle cx="806" cy="908" r="48" fill="#111111"/>
+  <circle cx="800" cy="902" r="48" fill="#F5A65B" stroke="#111111" stroke-width="5"/>
+  <rect x="784" y="882" width="11" height="40" rx="3" fill="#111111"/><rect x="805" y="882" width="11" height="40" rx="3" fill="#111111"/>
+  <rect x="204" y="884" width="120" height="46" rx="23" fill="#111111"/><rect x="200" y="880" width="120" height="46" rx="23" fill="#fff" stroke="#111111" stroke-width="3"/><text x="260" y="910" text-anchor="middle" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-weight="700" font-size="19" fill="#111111">Sleep</text><rect x="344" y="884" width="120" height="46" rx="23" fill="#111111"/><rect x="340" y="880" width="120" height="46" rx="23" fill="#fff" stroke="#111111" stroke-width="3"/><text x="400" y="910" text-anchor="middle" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-weight="700" font-size="19" fill="#111111">Speed</text><rect x="1144" y="884" width="120" height="46" rx="23" fill="#111111"/><rect x="1140" y="880" width="120" height="46" rx="23" fill="#fff" stroke="#111111" stroke-width="3"/><text x="1200" y="910" text-anchor="middle" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-weight="700" font-size="19" fill="#111111">Lyrics</text><rect x="1284" y="884" width="120" height="46" rx="23" fill="#111111"/><rect x="1280" y="880" width="120" height="46" rx="23" fill="#fff" stroke="#111111" stroke-width="3"/><text x="1340" y="910" text-anchor="middle" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-weight="700" font-size="19" fill="#111111">Queue</text>
+</svg>
